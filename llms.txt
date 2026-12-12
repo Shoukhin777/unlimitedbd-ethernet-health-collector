@@ -1,0 +1,18 @@
+# UnlimitedBD Ethernet Health Collector
+
+> Collect Linux interface link state, negotiated speed, duplex and error counters from sysfs and classify link or counter anomalies.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Symbolic interface observations or explicitly requested local Linux interface inventory.
+
+Outputs: Link speed/duplex, carrier status, error/drop count and diagnostic flags.
+
+Limits: Linux sysfs only for live collection; unavailable fields remain null. No driver changes, traffic generation or remote access. Counts are cumulative, not measured rates.
